@@ -8,35 +8,62 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Child-friendly color palette */
+    --background: 220 100% 98%;
+    --foreground: 220 20% 20%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 220 20% 20%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 220 20% 20%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Bright, playful primary colors */
+    --primary: 210 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 210 100% 45%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Fun secondary colors */
+    --secondary: 45 100% 55%;
+    --secondary-foreground: 220 20% 20%;
+    --secondary-hover: 45 100% 50%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Success green */
+    --success: 120 60% 50%;
+    --success-foreground: 0 0% 100%;
+    --success-hover: 120 60% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Warning orange */
+    --warning: 25 95% 55%;
+    --warning-foreground: 0 0% 100%;
+    --warning-hover: 25 95% 50%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Error red (child-friendly) */
+    --destructive: 0 70% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Soft accent colors */
+    --accent: 280 65% 65%;
+    --accent-foreground: 0 0% 100%;
+    --accent-hover: 280 65% 60%;
 
-    --radius: 0.5rem;
+    /* Muted colors for less important content */
+    --muted: 220 20% 92%;
+    --muted-foreground: 220 15% 50%;
+
+    /* Borders and inputs */
+    --border: 220 30% 85%;
+    --input: 220 30% 85%;
+    --ring: 210 100% 50%;
+
+    /* Gradients for fun backgrounds */
+    --gradient-primary: linear-gradient(135deg, hsl(210 100% 50%), hsl(280 65% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(45 100% 55%), hsl(25 95% 55%));
+    --gradient-success: linear-gradient(135deg, hsl(120 60% 50%), hsl(150 60% 50%));
+    --gradient-fun: linear-gradient(135deg, hsl(210 100% 50%), hsl(280 65% 65%), hsl(45 100% 55%));
+
+    /* Larger radius for child-friendly design */
+    --radius: 1rem;
 
     --sidebar-background: 0 0% 98%;
 
