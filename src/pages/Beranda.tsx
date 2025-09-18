@@ -8,8 +8,8 @@ const Beranda = () => {
       <main className="container mx-auto px-4 py-12">
         {/* Hero Section */}
         <div className="text-center mb-16">
-          <h1 className="text-5xl font-bold text-primary mb-4 font-fun animate-bounce-in">
-            Selamat Datang di Belajar Ceria! 🎉
+          <h1 className="text-5xl font-extrabold font-fun text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-orange-400 to-pink-500 animate-pulse mb-4">
+            Selamat Datang di Belajar Ceria! 
           </h1>
           <p className="text-xl text-foreground/80 mb-8 max-w-2xl mx-auto">
             Website pembelajaran interaktif yang menyenangkan untuk siswa sekolah dasar. 
@@ -17,12 +17,19 @@ const Beranda = () => {
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Link to="/materi">
-              <Button size="lg" className="bg-gradient-primary hover:scale-105 transition-transform duration-200 text-lg px-8 py-4 animate-float">
+              <Button
+                size="lg"
+                className="bg-gradient-primary hover:scale-105 transition-transform duration-200 text-lg px-8 py-4"
+              >
                 🚀 Mulai Belajar
               </Button>
             </Link>
             <Link to="/kuis">
-              <Button variant="secondary" size="lg" className="hover:scale-105 transition-transform duration-200 text-lg px-8 py-4">
+              <Button
+                variant="secondary"
+                size="lg"
+                className="hover:scale-105 transition-transform duration-200 text-lg px-8 py-4"
+              >
                 🎮 Main Kuis
               </Button>
             </Link>
@@ -31,7 +38,7 @@ const Beranda = () => {
 
         {/* Features Cards */}
         <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-          <Card className="transform hover:scale-105 transition-all duration-300 hover:shadow-xl animate-bounce-in">
+          <Card className="transform hover:scale-105 transition-all duration-300 hover:shadow-xl">
             <CardHeader className="text-center">
               <div className="text-4xl mb-2">📊</div>
               <CardTitle className="text-primary font-fun">Matematika Dasar</CardTitle>
@@ -43,7 +50,7 @@ const Beranda = () => {
             </CardContent>
           </Card>
 
-          <Card className="transform hover:scale-105 transition-all duration-300 hover:shadow-xl animate-bounce-in delay-100">
+          <Card className="transform hover:scale-105 transition-all duration-300 hover:shadow-xl">
             <CardHeader className="text-center">
               <div className="text-4xl mb-2">🎯</div>
               <CardTitle className="text-primary font-fun">Kuis Interaktif</CardTitle>
@@ -55,7 +62,7 @@ const Beranda = () => {
             </CardContent>
           </Card>
 
-          <Card className="transform hover:scale-105 transition-all duration-300 hover:shadow-xl animate-bounce-in delay-200">
+          <Card className="transform hover:scale-105 transition-all duration-300 hover:shadow-xl">
             <CardHeader className="text-center">
               <div className="text-4xl mb-2">🏆</div>
               <CardTitle className="text-primary font-fun">Belajar Sambil Bermain</CardTitle>

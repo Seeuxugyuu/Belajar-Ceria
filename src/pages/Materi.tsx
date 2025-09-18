@@ -44,7 +44,7 @@ const Materi = () => {
     <div className="min-h-screen bg-gradient-fun">
       <main className="container mx-auto px-4 py-8">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-primary mb-4 font-fun animate-bounce-in">
+          <h1 className="text-4xl font-bold mb-4 font-fun animate-bounce-in text-yellow-300 drop-shadow-lg">
             📚 Materi Pembelajaran
           </h1>
           <p className="text-lg text-foreground/80">

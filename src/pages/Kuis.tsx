@@ -167,8 +167,8 @@ const Kuis = () => {
     <div className="min-h-screen bg-gradient-fun">
       <main className="container mx-auto px-4 py-8">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-primary mb-4 font-fun animate-bounce-in">
-            🎯 Kuis Matematika
+          <h1 className="text-4xl font-extrabold font-fun text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-orange-400 to-pink-500 animate-pulse mb-4">
+             Kuis Matematika
           </h1>
           <div className="text-lg text-foreground/80">
             Soal {currentQuestionIndex + 1} dari {questions.length}
